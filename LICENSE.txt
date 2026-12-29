@@ -1,0 +1,43 @@
+FREE PYTHON PHYSICS SHORTS STARTER - 1 ARENA DEMO
+LICENSE AGREEMENT (FREE DEMO)
+Version 1.0
+
+Copyright (c) 2026 Neon Physics Kit. All rights reserved.
+
+This license applies to the starter demo software, source code, documentation and
+sample media in this package (the "Demo").
+
+1. WHAT YOU CAN DO
+   - Use the Demo to render videos for personal and commercial purposes, including
+     monetized YouTube Shorts, TikTok, Instagram Reels and other social platforms.
+   - Publish, monetize and edit the videos you generate with the Demo without
+     attribution and without any royalty or revenue share.
+   - Modify the source code for your own projects and use your modified version to
+     render your own videos.
+   - Share the original, unmodified Demo ZIP with a link to where you got it.
+
+2. WHAT YOU CANNOT DO
+   - Resell, sublicense, share, publish or give away the Demo or any part of its source
+     code or documentation, whether original or modified, as a template, starter kit,
+     boilerplate, asset pack or competing product.
+   - Upload the Demo or its source files to public repositories, file-sharing sites or
+     marketplaces.
+   - Sell, rent or redistribute the sample videos as standalone stock footage.
+
+3. NUMBER OF USERS
+   A single license covers one person or one business entity.
+
+4. THIRD-PARTY COMPONENTS
+   - Anton font (assets/fonts/Anton-Regular.ttf): Copyright 2020 The Anton Project
+     Authors, licensed under the SIL Open Font License 1.1 (see assets/fonts/OFL.txt).
+   - NumPy: BSD 3-Clause License. Pillow: HPND License. FFmpeg: LGPL/GPL (installed
+     separately; not included in this Demo).
+
+5. NO WARRANTY
+   THE DEMO IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS BE LIABLE
+   FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE DEMO.
+
+6. SUPPORT
+   Questions can be sent to the store contact address on your receipt.
